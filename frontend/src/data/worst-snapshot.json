@@ -5,25 +5,25 @@
       "city_id": 1,
       "city_name": "Delhi",
       "state": "Delhi",
-      "aqi_value": 467,
-      "pm25": 460,
-      "timestamp": "2026-12-23T13:39:19.607105"
+      "aqi_value": 385,
+      "pm25": 385,
+      "timestamp": "2026-12-23T22:46:04.516126"
     },
     {
-      "city_id": 5,
-      "city_name": "Kolkata",
-      "state": "West Bengal",
-      "aqi_value": 256,
-      "pm25": 256,
-      "timestamp": "2026-12-23T13:39:20.634449"
+      "city_id": 24,
+      "city_name": "Kochi",
+      "state": "Kerala",
+      "aqi_value": 252,
+      "pm25": 146.2,
+      "timestamp": "2026-12-23T22:46:05.523772"
     },
     {
       "city_id": 27,
       "city_name": "Ranchi",
       "state": "Jharkhand",
-      "aqi_value": 244.8,
-      "pm25": 150.6,
-      "timestamp": "2026-12-23T13:39:21.792336"
+      "aqi_value": 239,
+      "pm25": 137.6,
+      "timestamp": "2026-12-23T22:46:07.268548"
     },
     {
       "city_id": 7,
@@ -31,55 +31,55 @@
       "state": "Maharashtra",
       "aqi_value": 232,
       "pm25": 232,
-      "timestamp": "2026-12-23T13:39:21.534410"
+      "timestamp": "2026-12-23T22:46:06.898263"
     },
     {
-      "city_id": 24,
-      "city_name": "Kochi",
-      "state": "Kerala",
-      "aqi_value": 218.8,
-      "pm25": 141.1,
-      "timestamp": "2026-12-23T13:39:20.505058"
-    },
-    {
-      "city_id": 30,
-      "city_name": "Meerut",
-      "state": "Uttar Pradesh",
-      "aqi_value": 165,
-      "pm25": 165,
-      "timestamp": "2026-12-23T13:39:21.021417"
-    },
-    {
-      "city_id": 12,
-      "city_name": "Nagpur",
-      "state": "Maharashtra",
-      "aqi_value": 163,
-      "pm25": 163,
-      "timestamp": "2026-12-23T13:39:21.279467"
+      "city_id": 5,
+      "city_name": "Kolkata",
+      "state": "West Bengal",
+      "aqi_value": 181,
+      "pm25": 181,
+      "timestamp": "2026-12-23T22:46:05.642957"
     },
     {
       "city_id": 16,
       "city_name": "Ludhiana",
       "state": "Punjab",
-      "aqi_value": 162,
-      "pm25": 162,
-      "timestamp": "2026-12-23T13:39:20.893587"
+      "aqi_value": 171,
+      "pm25": 171,
+      "timestamp": "2026-12-23T22:46:05.882250"
     },
     {
-      "city_id": 2,
-      "city_name": "Mumbai",
+      "city_id": 22,
+      "city_name": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "aqi_value": 168.5,
+      "pm25": 92.3,
+      "timestamp": "2026-12-23T22:46:07.987637"
+    },
+    {
+      "city_id": 25,
+      "city_name": "Chandigarh",
+      "state": "Chandigarh",
+      "aqi_value": 166,
+      "pm25": 166,
+      "timestamp": "2026-12-23T22:46:03.972416"
+    },
+    {
+      "city_id": 12,
+      "city_name": "Nagpur",
       "state": "Maharashtra",
-      "aqi_value": 161,
-      "pm25": 161,
-      "timestamp": "2026-12-23T13:39:21.152084"
+      "aqi_value": 164,
+      "pm25": 164,
+      "timestamp": "2026-12-23T22:46:06.314299"
     },
     {
       "city_id": 9,
       "city_name": "Jaipur",
       "state": "Rajasthan",
-      "aqi_value": 159,
-      "pm25": 159,
-      "timestamp": "2026-12-23T13:39:20.117027"
+      "aqi_value": 162,
+      "pm25": 162,
+      "timestamp": "2026-12-23T22:46:05.167564"
     }
   ]
 }
