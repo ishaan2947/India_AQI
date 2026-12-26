@@ -5,11 +5,11 @@
     "lat": 27.1767,
     "lng": 78.0081,
     "id": 17,
-    "created_at": "2026-12-26T00:58:12.204380",
-    "latest_aqi": 172,
-    "latest_pm25": 172,
-    "latest_timestamp": "2026-12-26T05:58:13.993470",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.178596",
+    "latest_aqi": 213,
+    "latest_pm25": 133.2,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Ahmedabad",
@@ -17,11 +17,11 @@
     "lat": 23.0225,
     "lng": 72.5714,
     "id": 8,
-    "created_at": "2026-12-26T00:58:11.697758",
-    "latest_aqi": 163,
-    "latest_pm25": 163,
-    "latest_timestamp": "2026-12-26T05:58:14.112181",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.061688",
+    "latest_aqi": 201.1,
+    "latest_pm25": 126.1,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Amritsar",
@@ -29,11 +29,11 @@
     "lat": 31.634,
     "lng": 74.8723,
     "id": 19,
-    "created_at": "2026-12-26T00:58:12.352271",
-    "latest_aqi": 167,
-    "latest_pm25": 167,
-    "latest_timestamp": "2026-12-26T05:58:14.232115",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.194312",
+    "latest_aqi": 141,
+    "latest_pm25": 88.4,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Bangalore",
@@ -41,11 +41,11 @@
     "lat": 12.9716,
     "lng": 77.5946,
     "id": 3,
-    "created_at": "2026-12-26T00:58:11.338242",
-    "latest_aqi": 108,
-    "latest_pm25": 108,
-    "latest_timestamp": "2026-12-26T05:58:14.353891",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:23.963740",
+    "latest_aqi": 93.9,
+    "latest_pm25": 46.8,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Bhopal",
@@ -53,11 +53,11 @@
     "lat": 23.2599,
     "lng": 77.4126,
     "id": 15,
-    "created_at": "2026-12-26T00:58:12.000062",
-    "latest_aqi": 150,
-    "latest_pm25": 150,
-    "latest_timestamp": "2026-12-26T05:58:14.472974",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.165608",
+    "latest_aqi": 237.4,
+    "latest_pm25": 139.6,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Chandigarh",
@@ -65,11 +65,11 @@
     "lat": 30.7333,
     "lng": 76.7794,
     "id": 25,
-    "created_at": "2026-12-26T00:58:12.577434",
-    "latest_aqi": 140,
-    "latest_pm25": 140,
-    "latest_timestamp": "2026-12-26T05:58:14.590603",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.286418",
+    "latest_aqi": 88,
+    "latest_pm25": 44.2,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Chennai",
@@ -77,11 +77,11 @@
     "lat": 13.0827,
     "lng": 80.2707,
     "id": 4,
-    "created_at": "2026-12-26T00:58:11.422203",
-    "latest_aqi": 89,
-    "latest_pm25": 89,
-    "latest_timestamp": "2026-12-26T05:58:14.707782",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:23.973384",
+    "latest_aqi": 236.1,
+    "latest_pm25": 132.8,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Coimbatore",
@@ -89,11 +89,11 @@
     "lat": 11.0168,
     "lng": 76.9558,
     "id": 23,
-    "created_at": "2026-12-26T00:58:12.505137",
-    "latest_aqi": 96,
-    "latest_pm25": 96,
-    "latest_timestamp": "2026-12-26T05:58:14.825120",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.272501",
+    "latest_aqi": 119.1,
+    "latest_pm25": 73.2,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Delhi",
@@ -101,11 +101,11 @@
     "lat": 28.6139,
     "lng": 77.209,
     "id": 1,
-    "created_at": "2026-12-26T00:58:11.228517",
-    "latest_aqi": 268,
-    "latest_pm25": 268,
-    "latest_timestamp": "2026-12-26T05:58:14.943908",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:23.868055",
+    "latest_aqi": 206.7,
+    "latest_pm25": 116.5,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Guwahati",
@@ -113,11 +113,11 @@
     "lat": 26.1445,
     "lng": 91.7362,
     "id": 26,
-    "created_at": "2026-12-26T00:58:12.611303",
-    "latest_aqi": 155,
-    "latest_pm25": 155,
-    "latest_timestamp": "2026-12-26T05:58:15.062975",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.296342",
+    "latest_aqi": 132.9,
+    "latest_pm25": 81.9,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Hyderabad",
@@ -125,11 +125,11 @@
     "lat": 17.385,
     "lng": 78.4867,
     "id": 6,
-    "created_at": "2026-12-26T00:58:11.537727",
-    "latest_aqi": 83,
-    "latest_pm25": 83,
-    "latest_timestamp": "2026-12-26T05:58:15.181098",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:23.990171",
+    "latest_aqi": 61.8,
+    "latest_pm25": 32.6,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Indore",
@@ -137,10 +137,10 @@
     "lat": 22.7196,
     "lng": 75.8577,
     "id": 14,
-    "created_at": "2026-12-26T00:58:11.935392",
-    "latest_aqi": 134.1,
-    "latest_pm25": 72.7,
-    "latest_timestamp": "2026-12-26T05:58:15.300216",
+    "created_at": "2026-12-26T17:26:24.159864",
+    "latest_aqi": 80.9,
+    "latest_pm25": 56.4,
+    "latest_timestamp": "2026-12-26T16:00:00",
     "latest_source": "synthetic"
   },
   {
@@ -149,11 +149,11 @@
     "lat": 26.9124,
     "lng": 75.7873,
     "id": 9,
-    "created_at": "2026-12-26T00:58:11.723092",
-    "latest_aqi": 147,
-    "latest_pm25": 147,
-    "latest_timestamp": "2026-12-26T05:58:15.417464",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.068773",
+    "latest_aqi": 94.7,
+    "latest_pm25": 61.8,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Jodhpur",
@@ -161,11 +161,11 @@
     "lat": 26.2389,
     "lng": 73.0243,
     "id": 29,
-    "created_at": "2026-12-26T00:58:12.714440",
-    "latest_aqi": 153,
-    "latest_pm25": 118,
-    "latest_timestamp": "2026-12-26T05:58:15.536195",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.374934",
+    "latest_aqi": 121.9,
+    "latest_pm25": 73.7,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Kanpur",
@@ -173,11 +173,11 @@
     "lat": 26.4499,
     "lng": 80.3319,
     "id": 11,
-    "created_at": "2026-12-26T00:58:11.799003",
-    "latest_aqi": 148,
-    "latest_pm25": 148,
-    "latest_timestamp": "2026-12-26T05:58:15.654913",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.082656",
+    "latest_aqi": 112.7,
+    "latest_pm25": 73.2,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Kochi",
@@ -185,10 +185,10 @@
     "lat": 9.9312,
     "lng": 76.2673,
     "id": 24,
-    "created_at": "2026-12-26T00:58:12.549052",
-    "latest_aqi": 272.2,
-    "latest_pm25": 172.8,
-    "latest_timestamp": "2026-12-26T05:58:15.773392",
+    "created_at": "2026-12-26T17:26:24.278591",
+    "latest_aqi": 229.9,
+    "latest_pm25": 136.8,
+    "latest_timestamp": "2026-12-26T16:00:00",
     "latest_source": "synthetic"
   },
   {
@@ -197,11 +197,11 @@
     "lat": 22.5726,
     "lng": 88.3639,
     "id": 5,
-    "created_at": "2026-12-26T00:58:11.492381",
-    "latest_aqi": 164,
-    "latest_pm25": 164,
-    "latest_timestamp": "2026-12-26T05:58:15.890302",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:23.981066",
+    "latest_aqi": 103.9,
+    "latest_pm25": 60,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Lucknow",
@@ -209,11 +209,11 @@
     "lat": 26.8467,
     "lng": 80.9462,
     "id": 10,
-    "created_at": "2026-12-26T00:58:11.756577",
-    "latest_aqi": 152,
-    "latest_pm25": 152,
-    "latest_timestamp": "2026-12-26T05:58:16.007744",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.074374",
+    "latest_aqi": 153.5,
+    "latest_pm25": 88.6,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Ludhiana",
@@ -221,11 +221,11 @@
     "lat": 30.901,
     "lng": 75.8573,
     "id": 16,
-    "created_at": "2026-12-26T00:58:12.106741",
-    "latest_aqi": 157,
-    "latest_pm25": 157,
-    "latest_timestamp": "2026-12-26T05:58:16.124772",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.171114",
+    "latest_aqi": 78,
+    "latest_pm25": 48.4,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Meerut",
@@ -233,11 +233,11 @@
     "lat": 28.9845,
     "lng": 77.7064,
     "id": 30,
-    "created_at": "2026-12-26T00:58:12.814443",
-    "latest_aqi": 134,
-    "latest_pm25": 134,
-    "latest_timestamp": "2026-12-26T05:58:16.242167",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.383599",
+    "latest_aqi": 113.5,
+    "latest_pm25": 60.8,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Mumbai",
@@ -245,11 +245,11 @@
     "lat": 19.076,
     "lng": 72.8777,
     "id": 2,
-    "created_at": "2026-12-26T00:58:11.284039",
-    "latest_aqi": 175,
-    "latest_pm25": 175,
-    "latest_timestamp": "2026-12-26T05:58:16.359117",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:23.954934",
+    "latest_aqi": 74.6,
+    "latest_pm25": 41.7,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Nagpur",
@@ -257,11 +257,11 @@
     "lat": 21.1458,
     "lng": 79.0882,
     "id": 12,
-    "created_at": "2026-12-26T00:58:11.847831",
-    "latest_aqi": 216,
-    "latest_pm25": 216,
-    "latest_timestamp": "2026-12-26T05:58:16.476893",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.088107",
+    "latest_aqi": 96.4,
+    "latest_pm25": 59.8,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Patna",
@@ -269,11 +269,11 @@
     "lat": 25.5941,
     "lng": 85.1376,
     "id": 13,
-    "created_at": "2026-12-26T00:58:11.902534",
-    "latest_aqi": 179,
-    "latest_pm25": 179,
-    "latest_timestamp": "2026-12-26T05:58:16.595617",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.096741",
+    "latest_aqi": 76.8,
+    "latest_pm25": 48.7,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Pune",
@@ -281,11 +281,11 @@
     "lat": 18.5204,
     "lng": 73.8567,
     "id": 7,
-    "created_at": "2026-12-26T00:58:11.654536",
-    "latest_aqi": 232,
-    "latest_pm25": 232,
-    "latest_timestamp": "2026-12-26T05:58:16.713021",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.055232",
+    "latest_aqi": 75.9,
+    "latest_pm25": 46.2,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Raipur",
@@ -293,10 +293,10 @@
     "lat": 21.2514,
     "lng": 81.6296,
     "id": 28,
-    "created_at": "2026-12-26T00:58:12.687785",
-    "latest_aqi": 163,
-    "latest_pm25": 98.4,
-    "latest_timestamp": "2026-12-26T05:58:16.831303",
+    "created_at": "2026-12-26T17:26:24.364925",
+    "latest_aqi": 118.8,
+    "latest_pm25": 63.7,
+    "latest_timestamp": "2026-12-26T16:00:00",
     "latest_source": "synthetic"
   },
   {
@@ -305,10 +305,10 @@
     "lat": 23.3441,
     "lng": 85.3096,
     "id": 27,
-    "created_at": "2026-12-26T00:58:12.652557",
-    "latest_aqi": 276.4,
-    "latest_pm25": 172.4,
-    "latest_timestamp": "2026-12-26T05:58:16.949362",
+    "created_at": "2026-12-26T17:26:24.356093",
+    "latest_aqi": 235.3,
+    "latest_pm25": 137.4,
+    "latest_timestamp": "2026-12-26T16:00:00",
     "latest_source": "synthetic"
   },
   {
@@ -317,10 +317,10 @@
     "lat": 21.1702,
     "lng": 72.8311,
     "id": 21,
-    "created_at": "2026-12-26T00:58:12.427847",
-    "latest_aqi": 164.7,
-    "latest_pm25": 97.9,
-    "latest_timestamp": "2026-12-26T05:58:17.066402",
+    "created_at": "2026-12-26T17:26:24.260672",
+    "latest_aqi": 109.8,
+    "latest_pm25": 73.5,
+    "latest_timestamp": "2026-12-26T16:00:00",
     "latest_source": "synthetic"
   },
   {
@@ -329,10 +329,10 @@
     "lat": 22.3072,
     "lng": 73.1812,
     "id": 20,
-    "created_at": "2026-12-26T00:58:12.392395",
-    "latest_aqi": 116.1,
-    "latest_pm25": 64.2,
-    "latest_timestamp": "2026-12-26T05:58:17.184036",
+    "created_at": "2026-12-26T17:26:24.199989",
+    "latest_aqi": 66.7,
+    "latest_pm25": 41.4,
+    "latest_timestamp": "2026-12-26T16:00:00",
     "latest_source": "synthetic"
   },
   {
@@ -341,11 +341,11 @@
     "lat": 25.3176,
     "lng": 82.9739,
     "id": 18,
-    "created_at": "2026-12-26T00:58:12.245404",
-    "latest_aqi": 161,
-    "latest_pm25": 161,
-    "latest_timestamp": "2026-12-26T05:58:17.302522",
-    "latest_source": "waqi"
+    "created_at": "2026-12-26T17:26:24.184337",
+    "latest_aqi": 109.5,
+    "latest_pm25": 67,
+    "latest_timestamp": "2026-12-26T16:00:00",
+    "latest_source": "synthetic"
   },
   {
     "name": "Visakhapatnam",
@@ -353,10 +353,10 @@
     "lat": 17.6868,
     "lng": 83.2185,
     "id": 22,
-    "created_at": "2026-12-26T00:58:12.464635",
-    "latest_aqi": 206,
-    "latest_pm25": 120.3,
-    "latest_timestamp": "2026-12-26T05:58:17.420396",
+    "created_at": "2026-12-26T17:26:24.266060",
+    "latest_aqi": 155.6,
+    "latest_pm25": 101.5,
+    "latest_timestamp": "2026-12-26T16:00:00",
     "latest_source": "synthetic"
   }
 ]
