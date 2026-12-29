@@ -2,84 +2,84 @@
   "label": "Most polluted cities",
   "entries": [
     {
-      "city_id": 4,
-      "city_name": "Chennai",
-      "state": "Tamil Nadu",
-      "aqi_value": 295.4,
-      "pm25": 174,
-      "timestamp": "2026-12-28T21:00:00"
-    },
-    {
-      "city_id": 15,
-      "city_name": "Bhopal",
-      "state": "Madhya Pradesh",
-      "aqi_value": 285.5,
-      "pm25": 162.3,
-      "timestamp": "2026-12-28T21:00:00"
-    },
-    {
       "city_id": 27,
       "city_name": "Ranchi",
       "state": "Jharkhand",
-      "aqi_value": 282.3,
-      "pm25": 166,
-      "timestamp": "2026-12-28T21:00:00"
+      "aqi_value": 307.9,
+      "pm25": 178.8,
+      "timestamp": "2026-12-29T07:14:05.479748"
     },
     {
       "city_id": 24,
       "city_name": "Kochi",
       "state": "Kerala",
-      "aqi_value": 276.3,
-      "pm25": 173.8,
-      "timestamp": "2026-12-28T21:00:00"
+      "aqi_value": 293.3,
+      "pm25": 182.8,
+      "timestamp": "2026-12-29T07:14:04.235716"
     },
     {
-      "city_id": 1,
-      "city_name": "Delhi",
-      "state": "Delhi",
-      "aqi_value": 271.7,
-      "pm25": 154.1,
-      "timestamp": "2026-12-28T21:00:00"
-    },
-    {
-      "city_id": 17,
-      "city_name": "Agra",
-      "state": "Uttar Pradesh",
-      "aqi_value": 255,
-      "pm25": 154.9,
-      "timestamp": "2026-12-28T21:00:00"
-    },
-    {
-      "city_id": 8,
-      "city_name": "Ahmedabad",
-      "state": "Gujarat",
-      "aqi_value": 236.7,
-      "pm25": 137.9,
-      "timestamp": "2026-12-28T21:00:00"
+      "city_id": 7,
+      "city_name": "Pune",
+      "state": "Maharashtra",
+      "aqi_value": 232,
+      "pm25": 232,
+      "timestamp": "2026-12-29T07:14:05.220620"
     },
     {
       "city_id": 22,
       "city_name": "Visakhapatnam",
       "state": "Andhra Pradesh",
-      "aqi_value": 220.3,
-      "pm25": 135,
-      "timestamp": "2026-12-28T21:00:00"
+      "aqi_value": 231.2,
+      "pm25": 144.6,
+      "timestamp": "2026-12-29T07:14:05.979273"
     },
     {
-      "city_id": 30,
-      "city_name": "Meerut",
-      "state": "Uttar Pradesh",
-      "aqi_value": 184,
+      "city_id": 21,
+      "city_name": "Surat",
+      "state": "Gujarat",
+      "aqi_value": 204.2,
       "pm25": 118.5,
-      "timestamp": "2026-12-28T21:00:00"
+      "timestamp": "2026-12-29T07:14:05.603857"
     },
     {
-      "city_id": 26,
-      "city_name": "Guwahati",
-      "state": "Assam",
-      "aqi_value": 183.4,
-      "pm25": 108.5,
-      "timestamp": "2026-12-28T21:00:00"
+      "city_id": 1,
+      "city_name": "Delhi",
+      "state": "Delhi",
+      "aqi_value": 183,
+      "pm25": 183,
+      "timestamp": "2026-12-29T07:14:03.361493"
+    },
+    {
+      "city_id": 28,
+      "city_name": "Raipur",
+      "state": "Chhattisgarh",
+      "aqi_value": 180.2,
+      "pm25": 101.8,
+      "timestamp": "2026-12-29T07:14:05.352265"
+    },
+    {
+      "city_id": 15,
+      "city_name": "Bhopal",
+      "state": "Madhya Pradesh",
+      "aqi_value": 175,
+      "pm25": 175,
+      "timestamp": "2026-12-29T07:14:02.871924"
+    },
+    {
+      "city_id": 5,
+      "city_name": "Kolkata",
+      "state": "West Bengal",
+      "aqi_value": 172,
+      "pm25": 172,
+      "timestamp": "2026-12-29T07:14:04.355832"
+    },
+    {
+      "city_id": 12,
+      "city_name": "Nagpur",
+      "state": "Maharashtra",
+      "aqi_value": 168,
+      "pm25": 168,
+      "timestamp": "2026-12-29T07:14:04.967215"
     }
   ]
 }
